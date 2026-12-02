@@ -92,7 +92,7 @@ const onSettingsClick = () => {
         <div class="sidebar-header">
             <div class="logo-container">
                 <BrandMark :size="28" />
-                <span v-if="!isCollapsed" class="logo-text brand-wordmark">ChatterMate</span>
+                <span v-if="!isCollapsed" class="logo-text brand-wordmark">APCOM</span>
             </div>
             <SidebarToggle :isCollapsed="isCollapsed" @toggle="emit('toggle')" />
         </div>

@@ -46,13 +46,13 @@ export function developerEmailHref(snippet: string): string {
   const body = [
     'Hi,',
     '',
-    'Could you add our ChatterMate chat to the website? Paste this just before </body> on every page:',
+    'Could you add our APCOM chat to the website? Paste this just before </body> on every page:',
     '',
     snippet,
     '',
     `Guide: ${WIDGET_INSTALL_GUIDE_URL}`,
   ].join('\n')
-  const params = new URLSearchParams({ subject: 'Add our ChatterMate chat to the website', body })
+  const params = new URLSearchParams({ subject: 'Add our APCOM chat to the website', body })
   return `mailto:?${params.toString().replace(/\+/g, '%20')}`
 }
 
@@ -86,7 +86,7 @@ export function buildWidgetEmbed(widgetId: string, requireTokenAuth?: boolean): 
         script.src = '${loaderOrigin}/webclient/chattermate.min.js';
         document.head.appendChild(script);
         })
-        .catch(e => console.error('[ChatterMate] Initialization failed:', e));
+        .catch(e => console.error('[APCOM Chat] Initialization failed:', e));
     })();
     <\/script>`
   }
@@ -108,7 +108,7 @@ export const AI_BUILDERS = 'Lovable, Bolt, v0, Cursor, Framer AI and similar too
 export function buildAiInstallPrompt(snippet: string): string {
   if (!snippet) return ''
   return [
-    'Add the ChatterMate chat widget to every page of my website.',
+    'Add the APCOM chat widget to every page of my website.',
     'Paste this snippet just before the closing </body> tag:',
     '',
     snippet,

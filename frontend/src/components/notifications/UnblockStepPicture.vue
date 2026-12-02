@@ -116,7 +116,7 @@ const host = typeof window === 'undefined' ? 'app.chattermate.chat' : window.loc
         <template v-if="picture.screen === 'apps'">
           <div class="usp-list-row usp-faint"><span class="usp-app-icon" />Calendar</div>
           <div class="usp-list-row usp-ring">
-            <span class="usp-app-icon usp-app-icon--ours" />ChatterMate
+            <span class="usp-app-icon usp-app-icon--ours" />APCOM Chat
             <font-awesome-icon icon="fa-solid fa-chevron-right" class="usp-chevron" />
           </div>
         </template>

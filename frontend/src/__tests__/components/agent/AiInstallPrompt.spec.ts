@@ -8,7 +8,7 @@ import { toast } from 'vue-sonner'
 import AiInstallPromptButton from '@/components/agent/AiInstallPromptButton.vue'
 import AiInstallPromptPreview from '@/components/agent/AiInstallPromptPreview.vue'
 
-const PROMPT = 'Add the ChatterMate chat widget to every page of my website.'
+const PROMPT = 'Add the APCOM chat widget to every page of my website.'
 const stubs = { 'font-awesome-icon': true }
 
 describe('AiInstallPromptButton', () => {

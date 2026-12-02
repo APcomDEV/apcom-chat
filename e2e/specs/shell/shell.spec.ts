@@ -3,11 +3,11 @@ import { test, expect, Dashboard, Sidebar } from '@e2e'
 test.describe('dashboard shell', () => {
   test('each page names itself in the browser tab and the header @shell', async ({ page, dashboard }) => {
     await dashboard.goto('/analytics')
-    await expect(page).toHaveTitle('Analytics · ChatterMate')
+    await expect(page).toHaveTitle('Analytics · APCOM Chat')
     await expect(dashboard.currentPageCrumb).toHaveText('Analytics')
 
     await dashboard.goto('/settings/ai-config')
-    await expect(page).toHaveTitle('AI Configuration · ChatterMate')
+    await expect(page).toHaveTitle('AI Configuration · APCOM Chat')
     await expect(dashboard.currentPageCrumb).toHaveText('AI Configuration')
   })
 
@@ -106,6 +106,6 @@ test.describe('inbox badge', () => {
     await expect(sidebar.badge('Inbox')).toHaveAttribute('title', /waiting for a human$/)
 
     await inbox.goto()
-    await expect(inbox.page).toHaveTitle(/^\([1-9]\d*\+?\) Inbox · ChatterMate$/)
+    await expect(inbox.page).toHaveTitle(/^\([1-9]\d*\+?\) Inbox · APCOM Chat$/)
   })
 })

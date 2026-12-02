@@ -27,7 +27,7 @@ export class WidgetInstallPage {
 
   /** The prompt itself, inside the "What gets copied" disclosure. */
   get aiPrompt(): Locator {
-    return this.page.getByText(/^Add the ChatterMate chat widget to every page/)
+    return this.page.getByText(/^Add the APCOM chat widget to every page/)
   }
 
   get whatGetsCopied(): Locator {

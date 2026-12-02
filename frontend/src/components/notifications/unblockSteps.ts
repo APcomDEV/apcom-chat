@@ -28,7 +28,7 @@ export type StepPicture =
   | { kind: 'safari-menu' }
   /** Safari Settings > Websites > Notifications, this site set to Allow */
   | { kind: 'safari-websites' }
-  /** iPhone Settings, the ChatterMate row, then the Allow Notifications switch */
+  /** iPhone Settings, the APCOM Chat row, then the Allow Notifications switch */
   | { kind: 'ios-settings'; screen: 'apps' | 'toggle' }
 
 export interface UnblockStep {

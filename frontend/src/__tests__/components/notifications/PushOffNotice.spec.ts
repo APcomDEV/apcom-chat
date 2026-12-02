@@ -60,7 +60,7 @@ describe('PushOffNotice', () => {
   it.each([
     ['off', 'Notifications are off on this device', "You won't hear about new chats until you turn them on.", 'Turn on'],
     ['blocked', 'Notifications are blocked in this browser', 'Click the icon left of the address bar and allow notifications.', 'Show me how'],
-    ['install', 'Add ChatterMate to your Home Screen', 'iPhone only sends notifications to installed apps. Tap Share, then Add to Home Screen.', null],
+    ['install', 'Add APCOM Chat to your Home Screen', 'iPhone only sends notifications to installed apps. Tap Share, then Add to Home Screen.', null],
     ['failed', "Couldn't set up notifications", "This device isn't receiving them yet.", 'Try again'],
   ] as const)('panel line reads the %s state', (reason, title, body, action) => {
     push.reason.value = reason

@@ -16,7 +16,7 @@ limitations under the License.
 
 <script setup lang="ts">
 // Under the composer: the AI disclosure (dropped once a person takes over) and the
-// "Powered by ChatterMate" link, one above the other: the
+// "Powered by APCOM" link, one above the other: the
 // full disclosure does not share a line with the link at the panel's width.
 // Screens with no conversation (workflow, unavailable) show the link only.
 import { computed, inject } from 'vue'
@@ -34,7 +34,7 @@ const showDisclaimer = computed(() => !props.brandingOnly && ctrl.showAiDisclaim
 <template>
     <p class="cm-footer">
         <span v-if="showDisclaimer" class="ai-disclaimer">{{ AI_DISCLAIMER_TEXT }}</span>
-        <a class="cm-footer__brand" href="https://chattermate.chat" target="_blank" rel="noopener">
+        <a class="cm-footer__brand" href="https://www.apcom.co.nz" target="_blank" rel="noopener">
             <BrandMark :size="13" />
             <span>{{ PANEL_COPY.poweredBy }} <strong>{{ PANEL_COPY.brandName }}</strong></span>
         </a>

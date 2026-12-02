@@ -155,7 +155,7 @@ function openTicket(id: string) {
                 <span
                   class="avatar"
                   :class="{ 'avatar-ai': !ticket.assignee_name }"
-                  :title="ticket.assignee_name || 'ChatterMate AI'"
+                  :title="ticket.assignee_name || 'APCOM AI'"
                 >
                   {{ ticketInitials(ticket.assignee_name) }}
                 </span>

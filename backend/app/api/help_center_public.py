@@ -77,7 +77,7 @@ from app.services.help_center_seo import (
 )
 from app.services.public_rate_limit import allow_request
 
-public_app = FastAPI(title="ChatterMate Help Center", docs_url=None, redoc_url=None, openapi_url=None)
+public_app = FastAPI(title="APCOM Chat Help Center", docs_url=None, redoc_url=None, openapi_url=None)
 install_error_handlers(public_app)
 # Serve ONLY help-center images on this app, so relative logo/article-image paths
 # resolve on a subdomain/custom-domain origin (host dispatch). Scoped to the

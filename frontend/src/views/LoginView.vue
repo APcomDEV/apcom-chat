@@ -290,7 +290,7 @@ const handleVerifyAndResetPassword = async () => {
                 <!-- Logo mark -->
                 <div class="auth-logo">
                     <BrandMark :size="32" />
-                    <span class="logo-word brand-wordmark">ChatterMate</span>
+                    <span class="logo-word brand-wordmark">APCOM</span>
                 </div>
 
                 <header class="auth-head">

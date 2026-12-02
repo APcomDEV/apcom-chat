@@ -7,7 +7,7 @@ test.use({ channel: 'chromium', serviceWorkers: 'allow' })
 
 const OFF = 'Notifications are off on this device'
 const BLOCKED = 'Notifications are blocked in this browser'
-const INSTALL = 'Add ChatterMate to your Home Screen'
+const INSTALL = 'Add APCOM Chat to your Home Screen'
 const FAILED = "Couldn't set up notifications"
 
 test.describe('notifications off on this device', () => {

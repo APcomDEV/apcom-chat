@@ -49,7 +49,7 @@ export const PUSH_OFF_COPY: Record<PushOffReason, PushOffCopy> = {
     icon: 'fa-solid fa-bell-slash',
   },
   install: {
-    title: 'Add ChatterMate to your Home Screen',
+    title: 'Add APCOM Chat to your Home Screen',
     body: 'iPhone only sends notifications to installed apps. Tap Share, then Add to Home Screen.',
     short: 'Add to Home Screen for notifications',
     icon: 'fa-solid fa-mobile-screen',

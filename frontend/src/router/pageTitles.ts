@@ -17,7 +17,7 @@ limitations under the License.
 import type { RouteLocationNormalizedLoaded } from 'vue-router'
 import { formatBadgeCount } from '@/utils/badgeCount'
 
-export const APP_NAME = 'ChatterMate'
+export const APP_NAME = 'APCOM Chat'
 
 /**
  * The name of every dashboard page, keyed by its route path pattern.
@@ -64,7 +64,7 @@ export function routePageTitle(route: Pick<RouteLocationNormalizedLoaded, 'match
 }
 
 /**
- * The browser tab title: "Analytics · ChatterMate", "(3) Inbox · ChatterMate"
+ * The browser tab title: "Analytics · APCOM Chat", "(3) Inbox · APCOM Chat"
  * when there is something waiting, or just the app name off the dashboard.
  */
 export function documentTitle(page?: string, count?: number | null): string {

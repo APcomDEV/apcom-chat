@@ -141,12 +141,12 @@ describe('the panel shell', () => {
         expect(wrapper!.attributes('style')).toContain('border-radius: 0')
     })
 
-    it('links "Powered by ChatterMate", with or without the AI disclosure', async () => {
+    it('links "Powered by APCOM", with or without the AI disclosure', async () => {
         panel()
-        expect(wrapper!.get('.cm-footer a').text().replace(/\s+/g, ' ')).toBe('Powered by ChatterMate')
+        expect(wrapper!.get('.cm-footer a').text().replace(/\s+/g, ' ')).toBe('Powered by APCOM')
         ctrl.showAiDisclaimer.value = false
         await nextTick()
-        expect(wrapper!.get('.cm-footer a').text().replace(/\s+/g, ' ')).toBe('Powered by ChatterMate')
+        expect(wrapper!.get('.cm-footer a').text().replace(/\s+/g, ' ')).toBe('Powered by APCOM')
     })
 
     it('asks before a new chat ends this one', async () => {
@@ -230,9 +230,9 @@ describe('the panel\'s screens and notices', () => {
         ['a landing page', { showLandingPage: ref(true), landingPageData: ref({ heading: 'Welcome' }) }],
         ['a full-screen form', { showFullScreenForm: ref(true), fullScreenFormData: ref({ title: 'Your details', fields: [] }) }],
         ['the unavailable notice', { showAuthError: ref(true), isApiKeyAuthRequired: ref(true) }],
-    ] as Array<[string, Partial<FakeController>]>)('keeps "Powered by ChatterMate" under %s, without the AI disclosure', (_name, state) => {
+    ] as Array<[string, Partial<FakeController>]>)('keeps "Powered by APCOM" under %s, without the AI disclosure', (_name, state) => {
         panel(state)
-        expect(wrapper!.get('.cm-footer a').text().replace(/\s+/g, ' ')).toBe('Powered by ChatterMate')
+        expect(wrapper!.get('.cm-footer a').text().replace(/\s+/g, ' ')).toBe('Powered by APCOM')
         expect(wrapper!.text()).not.toContain('AI can make mistakes')
     })
 

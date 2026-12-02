@@ -600,7 +600,7 @@ import {
       #${config.buttonId} .cm-ring.r2 { animation-delay: 1.2s; }
       ${launcherMotionCss('#' + config.buttonId, look, launcherAccent(config.chatBubbleColor), side, fill.shadow)}
 
-      /* Pulsing two-dot mark (closed): the ChatterMate mark's AI + human dots, drawn in
+      /* Pulsing two-dot mark (closed): the APCOM Chat mark's AI + human dots, drawn in
          the launcher's contrast colour so it reads on any brand colour. Absolutely centered so it stays pinned to the
          button's center regardless of the button's display mode (flex on desktop,
          block when .mobile-closed) or viewport. */
@@ -1789,11 +1789,11 @@ import {
       logoPath.setAttribute('opacity', '0.6');
       logoSvg.appendChild(logoPath);
       const footerText = document.createElement('a');
-      footerText.href = 'https://chattermate.chat';
+      footerText.href = 'https://www.apcom.co.nz';
       footerText.target = '_blank';
       footerText.rel = 'noopener noreferrer';
       footerText.className = 'chattermate-error-footer-link';
-      footerText.textContent = 'Powered by ChatterMate';
+      footerText.textContent = 'Powered by APCOM';
       footer.appendChild(logoSvg);
       footer.appendChild(footerText);
 
@@ -2652,8 +2652,8 @@ import {
       return false
     }
     fellBackInPage = true
-    console.warn('[ChatterMate] This page\'s Content-Security-Policy blocks the chat frame, so the chat runs inside the page instead. ' +
-      'For the framed chat, add to the policy: frame-src ' + sources.join(' ') + ' (the Widget tab in ChatterMate lists every source).')
+    console.warn('[APCOM Chat] This page\'s Content-Security-Policy blocks the chat frame, so the chat runs inside the page instead. ' +
+      'For the framed chat, add to the policy: frame-src ' + sources.join(' ') + ' (the Widget tab in APCOM Chat lists every source).')
     const wasOpen = !!(controller && controller.isOpen())
     const carried = Object.keys(listeners).map(function (event) { return [event, listeners[event].splice(0)] })
     // Until the in-page loader is up, the page's calls wait for it
@@ -2671,7 +2671,7 @@ import {
     // its inline scripts too): back to the framed widget, which shows why it can't load
     function backToFramed(reason) {
       if (inPageUnavailable) return
-      console.error('[ChatterMate] ' + reason + ' Add to the Content-Security-Policy: frame-src ' + sources.join(' '))
+      console.error('[APCOM Chat] ' + reason + ' Add to the Content-Security-Policy: frame-src ' + sources.join(' '))
       inPageUnavailable = true
       const inPage = window.ChatterMate
       if (inPage && inPage !== standIn && inPage !== ownApi && typeof inPage.destroy === 'function') inPage.destroy()

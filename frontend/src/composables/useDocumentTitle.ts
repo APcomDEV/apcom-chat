@@ -23,7 +23,7 @@ const COUNTED_PATH = '/conversations'
 
 /**
  * Keeps the browser tab title on the current dashboard page:
- * "Analytics · ChatterMate", and "(3) Inbox · ChatterMate" while 3 chats wait
+ * "Analytics · APCOM Chat", and "(3) Inbox · APCOM Chat" while 3 chats wait
  * for a human. Back to the plain app name when the dashboard unmounts, so the
  * login page never inherits the last page's title.
  */

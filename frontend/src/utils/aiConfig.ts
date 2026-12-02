@@ -19,7 +19,7 @@ import { aiService } from '@/services/ai'
 
 /**
  * Make sure the organization has an AI model before an agent is made. Hosted
- * builds switch on the managed ChatterMate AI (no key, the backend injects
+ * builds switch on the managed APCOM AI (no key, the backend injects
  * it); open source needs the admin's own provider, so false means "ask for
  * it first".
  */

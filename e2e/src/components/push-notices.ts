@@ -2,7 +2,7 @@ import type { Locator, Page } from '@playwright/test'
 import { step } from '../support/step'
 
 // The headings of the four states: off, blocked, iPhone Safari, failed
-const PUSH_OFF_TITLE = /^(Notifications are (off on this device|blocked in this browser)|Add ChatterMate to your Home Screen|Couldn't set up notifications)$/
+const PUSH_OFF_TITLE = /^(Notifications are (off on this device|blocked in this browser)|Add APCOM Chat to your Home Screen|Couldn't set up notifications)$/
 
 /**
  * "Notifications are off on this device": the line in the notification

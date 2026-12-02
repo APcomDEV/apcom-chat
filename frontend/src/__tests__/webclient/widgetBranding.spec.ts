@@ -32,7 +32,7 @@ const templateOf = (source: string) =>
     source.slice(source.indexOf('<template>'), source.lastIndexOf('</template>'))
 
 /**
- * "Powered by ChatterMate" shows on every plan, in the chat panel and in Ask AI.
+ * "Powered by APCOM" shows on every plan, in the chat panel and in Ask AI.
  */
 
 vi.mock('@/composables/useWidgetSocket', async () => (await import('./widgetHarness')).socketModule())
@@ -50,9 +50,9 @@ describe('the widget footer', () => {
         resetSocket()
     })
 
-    // The "Powered by ChatterMate" link, by where it goes and what it says.
-    const brandLink = () => wrapper.findAll('a[href="https://chattermate.chat"]')
-        .find((link: any) => link.text().replace(/\s+/g, ' ').includes('Powered by ChatterMate'))
+    // The "Powered by APCOM" link, by where it goes and what it says.
+    const brandLink = () => wrapper.findAll('a[href="https://www.apcom.co.nz"]')
+        .find((link: any) => link.text().replace(/\s+/g, ' ').includes('Powered by APCOM'))
 
     it('shows the branding', async () => {
         wrapper = (await mountWidget()).wrapper
@@ -64,12 +64,12 @@ describe('the widget footer', () => {
     // with nothing hiding it, so every screen shows it.
     it('draws the link from PanelFooter only, unconditionally', () => {
         const withLink = Object.entries(panelSources)
-            .filter(([, source]) => templateOf(source).includes('href="https://chattermate.chat"'))
+            .filter(([, source]) => templateOf(source).includes('href="https://www.apcom.co.nz"'))
             .map(([name]) => name)
         expect(withLink).toEqual(['PanelFooter.vue'])
 
         const template = templateOf(panelSources['PanelFooter.vue'])
-        const links = template.match(/<a\b[^>]*href="https:\/\/chattermate\.chat"[^>]*>/g) ?? []
+        const links = template.match(/<a\b[^>]*href="https:\/\/www\.apcom\.co\.nz"[^>]*>/g) ?? []
         expect(links.length).toBeGreaterThan(0)
         links.forEach(link => expect(link).not.toContain('v-if'))
     })

@@ -295,7 +295,7 @@ export function useLauncherSettings(
 
 export type LauncherSettings = ReturnType<typeof useLauncherSettings>
 
-// Launcher colour swatches: the ChatterMate mark first, then the brand accents.
+// Launcher colour swatches: the APCOM Chat mark first, then the brand accents.
 export const LAUNCHER_SWATCHES = [DEFAULT_LAUNCHER_COLOR, BRAND_COLORS.lime, BRAND_COLORS.coral, '#9D8CFF', '#5FE3D6', '#6EA8FF']
 
 /** Everything the launcher preview draws, from the form as it stands. */

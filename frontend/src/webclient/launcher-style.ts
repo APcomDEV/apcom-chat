@@ -45,11 +45,11 @@ export const LAUNCHER_DEFAULTS: LauncherStyle = {
   background: 'brand',
 }
 
-// An agent that never picked a colour gets the ChatterMate mark: the ink tile with
+// An agent that never picked a colour gets the APCOM Chat mark: the ink tile with
 // the lime (AI) and coral (human) dots.
 export const DEFAULT_LAUNCHER_COLOR = BRAND_COLORS.ink
 
-/** The dots' own colours when the launcher is the ChatterMate mark, else null (ink). */
+/** The dots' own colours when the launcher is the APCOM Chat mark, else null (ink). */
 export function launcherDotColors(brand: string): [string, string] | null {
   return (brand || '').toUpperCase() === BRAND_COLORS.ink.toUpperCase()
     ? [BRAND_COLORS.lime, BRAND_COLORS.coral]
@@ -84,7 +84,7 @@ const svg = (attrs: string, body: string) =>
   `<svg viewBox="0 0 24 24" width="100%" height="100%" ${attrs} aria-hidden="true">${body}</svg>`
 
 export const LAUNCHER_ICON_SVG: Record<Exclude<LauncherIcon, 'logo'>, string> = {
-  // The ChatterMate mark's two dots.
+  // The APCOM Chat mark's two dots.
   dots: svg('fill="currentColor"', '<circle cx="7" cy="12" r="4.5"/><circle cx="17" cy="12" r="4.5"/>'),
   chat: svg(STROKE, '<path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 9 9 0 0 1-3.9-.9L3 20.5l1.6-4.6A8.4 8.4 0 0 1 3 11.5 8.5 8.5 0 0 1 12 3a8.5 8.5 0 0 1 9 8.5z"/>'),
   headset: svg(STROKE, '<path d="M4 15v-3a8 8 0 0 1 16 0v3"/><path d="M4 14h3v5H5a1 1 0 0 1-1-1z"/><path d="M20 14h-3v5h2a1 1 0 0 0 1-1z"/><path d="M17 19c0 1.4-2 2-4.5 2"/>'),

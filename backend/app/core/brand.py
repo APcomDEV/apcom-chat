@@ -23,8 +23,8 @@ use; tests/core/test_brand_colors.py fails if the two drift.
 from types import MappingProxyType
 
 BRAND_COLORS = MappingProxyType({
-    "ink": "#12150E",    # the tile
-    "lime": "#C9F24E",   # the AI dot
-    "coral": "#FF9D87",  # the human dot
+    "ink": "#052059",    # the tile (APCOM navy)
+    "lime": "#78BCFF",   # the AI dot (APCOM light blue)
+    "coral": "#EF223A",  # the human dot (APCOM red)
     "paper": "#F5F6F0",  # light ground / text on dark
 })

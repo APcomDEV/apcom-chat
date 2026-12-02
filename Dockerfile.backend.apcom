@@ -1,0 +1,15 @@
+# APCOM build of the backend (2026-12-02): the upstream 1.0.37 image with this fork's
+# branded backend/app and a widget bundle rebuilt from this fork's frontend.
+ARG BUILDPLATFORM=linux/amd64
+FROM --platform=$BUILDPLATFORM node:22-slim AS widget
+WORKDIR /app
+COPY frontend/package*.json ./
+RUN npm install --no-audit --no-fund
+COPY frontend/ .
+ENV CHATTERMATE_IMAGE_BUILD=1
+RUN npm run build:widgetdocker
+
+FROM chattermate/backend:1.0.37
+COPY backend/app ./app
+COPY backend/assets ./assets
+COPY --from=widget /app/backend-assets/widget.js /app/backend-assets/widget.css ./assets/

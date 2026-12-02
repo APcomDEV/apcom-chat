@@ -67,7 +67,7 @@ function submitReject(reason: string) {
         <div>
           <div class="banner-title">AI proposes a resolution — awaiting your approval</div>
           <div class="banner-sub">
-            Approving resolves the ticket and sends the customer message below. ChatterMate never
+            Approving resolves the ticket and sends the customer message below. APCOM Chat never
             executes infrastructure changes — any fix stays with your team.
           </div>
         </div>

@@ -199,27 +199,27 @@ describe('DashboardLayout - tab title', () => {
 
   it('names the page in the browser tab', async () => {
     await mountAt('/analytics')
-    expect(document.title).toBe('Analytics · ChatterMate')
+    expect(document.title).toBe('Analytics · APCOM Chat')
   })
 
   it('prefixes the Inbox with the chats waiting for a human', async () => {
     await mountAt('/conversations')
-    expect(document.title).toBe('(3) Inbox · ChatterMate')
+    expect(document.title).toBe('(3) Inbox · APCOM Chat')
   })
 
   it('follows navigation and resets when the dashboard closes', async () => {
     const { wrapper, router } = await mountAt('/analytics')
     await router.push('/conversations')
     await flushPromises()
-    expect(document.title).toBe('(3) Inbox · ChatterMate')
+    expect(document.title).toBe('(3) Inbox · APCOM Chat')
 
     wrapper.unmount()
-    expect(document.title).toBe('ChatterMate')
+    expect(document.title).toBe('APCOM Chat')
   })
 
   it('falls back to the app name on a page without a title', async () => {
     await mountAt('/')
-    expect(document.title).toBe('ChatterMate')
+    expect(document.title).toBe('APCOM Chat')
   })
 })
 

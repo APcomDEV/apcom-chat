@@ -65,7 +65,7 @@ org content safe. Colors: only `--brand`/`--brand-ink` come from the server
       --sans: 'Instrument Sans', system-ui, -apple-system, sans-serif;
       --display: 'Sora', var(--sans);
       --mono: 'JetBrains Mono', ui-monospace, monospace;
-      /* ChatterMate mark in the "Powered by" chip (app/core/brand.py). */
+      /* APCOM mark in the "Powered by" chip (app/core/brand.py). */
       --logo-ink: {{ brand_colors.ink }};
       --logo-lime: {{ brand_colors.lime }};
       --logo-coral: {{ brand_colors.coral }};
@@ -372,9 +372,9 @@ org content safe. Colors: only `--brand`/`--brand-ink` come from the server
         {% endif %}
         <span class="hc-name">{{ row.organization.name }}</span>
       </div>
-      <a class="hc-powered" href="https://chattermate.chat" target="_blank" rel="noopener">
+      <a class="hc-powered" href="https://www.apcom.co.nz" target="_blank" rel="noopener">
         <span>Powered by</span>
-        <strong><svg class="hc-cm-mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16"/><circle class="ai" cx="22" cy="32" r="10"/><circle class="human" cx="42" cy="32" r="10"/></svg> ChatterMate</strong>
+        <strong><svg class="hc-cm-mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#052059"/><path d="M19 47 L32 17 L45 47" fill="none" stroke="#fff" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M24.5 37 H39.5" fill="none" stroke="#fff" stroke-width="5.5" stroke-linecap="round"/><circle cx="47.5" cy="16.5" r="4.5" fill="#EF223A"/></svg> APCOM</strong>
       </a>
     </div>
   </footer>

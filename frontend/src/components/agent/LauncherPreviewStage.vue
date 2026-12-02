@@ -53,7 +53,7 @@ const open = ref(false)
 
 const fill = computed(() => launcherFill(props.look, props.brand))
 const accent = computed(() => launcherAccent(props.brand))
-// The default launcher is the ChatterMate mark: lime and coral dots on the ink tile.
+// The default launcher is the APCOM Chat mark: lime and coral dots on the ink tile.
 const dotColors = computed(() => (props.look.icon === 'dots' ? launcherDotColors(props.brand) : null))
 const onBrand = computed(() => readableInkOn(props.brand))
 const aboveLauncher = computed(() => EDGE + props.look.px + GAP)

@@ -85,7 +85,7 @@ const META_FORMS = {
 
 const form = computed(() => META_FORMS[props.channel])
 // Reconnecting an account that isn't from the customer's own app (one-click
-// signup): its token is ChatterMate's, so there's no secret of theirs to enter.
+// signup): its token is APCOM Chat's, so there's no secret of theirs to enter.
 // Own-app accounts carry their webhook address, so they're the ones without it.
 const secretOptional = Boolean(props.existingAccount && !props.existingAccount.webhook_url)
 const fields = computed(() => form.value.fields.map(field => (
@@ -228,7 +228,7 @@ const saveAgent = async () => {
           <font-awesome-icon icon="fa-solid fa-spinner" spin />
         </div>
 
-        <!-- One-click signup under ChatterMate's Meta app; the manual form
+        <!-- One-click signup under APCOM Chat's Meta app; the manual form
              stays available for anyone who already has their own credentials. -->
         <div v-else-if="signupEnabled && !showManualForm" class="meta-signup">
           <p class="meta-intro">{{ signupCopy.intro }}</p>

@@ -82,7 +82,7 @@ const activeTab = ref(hasEnterpriseModule ? 'chattermate' : 'custom')
 // Watch for existing configuration changes to set the correct tab
 watch([hasExistingConfig, setupConfig], ([hasConfig, config]) => {
   if (hasConfig && config.provider) {
-    // If existing config is ChatterMate, show ChatterMate tab
+    // If existing config is APCOM Chat, show APCOM Chat tab
     if (config.provider.toLowerCase() === 'chattermate' && hasEnterpriseModule) {
       activeTab.value = 'chattermate'
     } else {
@@ -346,7 +346,7 @@ const setupChatterMateAI = async () => {
       emit('ai-setup-complete')
     }
   } catch (error) {
-    console.error('ChatterMate setup error:', error)
+    console.error('APCOM Chat setup error:', error)
   }
 }
 
@@ -357,10 +357,10 @@ const submitButtonText = computed(() => {
 })
 
 const chatterMateButtonText = computed(() => {
-  return hasExistingConfig.value ? 'Switch to ChatterMate AI' : 'Use ChatterMate AI'
+  return hasExistingConfig.value ? 'Switch to APCOM AI' : 'Use APCOM AI'
 })
 
-/** The saved setup already runs on ChatterMate AI: nothing to switch to. */
+/** The saved setup already runs on APCOM AI: nothing to switch to. */
 const usingChatterMate = computed(() => savedProvider.value === 'chattermate')
 
 const subtitle = computed(() =>
@@ -401,7 +401,7 @@ const subtitle = computed(() =>
                 <circle cx="12" cy="12" r="8"></circle>
               </svg>
             </span>
-            <span class="tab-label">ChatterMate AI</span>
+            <span class="tab-label">APCOM AI</span>
           </div>
           <div
             class="tab"
@@ -441,7 +441,7 @@ const subtitle = computed(() =>
                   <span class="active-dot"></span>
                   <span class="active-text">ACTIVE</span>
                 </span>
-                <h4>ChatterMate AI</h4>
+                <h4>APCOM AI</h4>
                 <p class="provider-tagline">Zero setup. Managed models, ready instantly — this is the default.</p>
               </div>
 

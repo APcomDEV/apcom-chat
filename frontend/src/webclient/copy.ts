@@ -49,9 +49,9 @@ export const PANEL_COPY = {
     attach: 'Attach a file',
     /** While picked files upload. Same text as classic. */
     uploading: 'Uploading files...',
-    /** The footer link: "Powered by ChatterMate" (its accessible name). */
+    /** The footer link: "Powered by APCOM" (its accessible name). */
     poweredBy: 'Powered by',
-    brandName: 'ChatterMate',
+    brandName: 'APCOM',
     removeFile: (name: string) => `Remove ${name}`,
     /** The label row above an answer: the agent's own name, as the merchant wrote it. */
     answerLabel: (agent: string) => agent.trim() || 'Assistant',

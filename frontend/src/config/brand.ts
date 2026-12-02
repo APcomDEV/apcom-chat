@@ -15,7 +15,7 @@ limitations under the License.
 */
 
 /**
- * ChatterMate logo colours, the same in every theme. The values live in
+ * APCOM Chat logo colours, the same in every theme. The values live in
  * brand-colors.json, which the backend mirrors in app/core/brand.py (the help
  * center and emails); tests/core/test_brand_colors.py keeps the two in step.
  */

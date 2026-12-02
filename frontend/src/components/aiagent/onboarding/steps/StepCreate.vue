@@ -25,7 +25,7 @@ import { subscriptionStorage } from '@/utils/storage'
 import { useUpgradePlan } from '@/composables/useUpgradePlan'
 import type { Agent } from '@/types/agent'
 
-// Lazy-load the provider setup form — only needed on OSS builds without ChatterMate AI
+// Lazy-load the provider setup form — only needed on OSS builds without APCOM AI
 const AISetup = defineAsyncComponent(() => import('@/components/ai/AISetup.vue'))
 
 const { hasEnterpriseModule, enterpriseComponent, moduleImports } = useEnterpriseFeatures()
@@ -210,7 +210,7 @@ const generateWithAI = async () => {
     isGenerating.value = false
   }
 }
-// OSS-only: when ChatterMate AI isn't available we must collect a provider key first
+// OSS-only: when APCOM AI isn't available we must collect a provider key first
 const showAiGate = ref(false)
 
 const ensureAIConfig = async (): Promise<boolean> => {
@@ -431,7 +431,7 @@ const onAiConfigured = async () => {
       <div class="ai-note">
         <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="8" /></svg>
         <span>
-          Powered by ChatterMate AI — ready instantly. Want your own model? Set it later in
+          Powered by APCOM AI — ready instantly. Want your own model? Set it later in
           <strong>AI Configuration → Advanced</strong>.
         </span>
       </div>
