@@ -59,6 +59,15 @@ class Settings(BaseSettings):
     # Firebase config
     FIREBASE_CREDENTIALS: str = os.getenv(
         "FIREBASE_CREDENTIALS", "app/config/firebase-config.json")
+
+    # APCOM: lead alerts (app/services/lead_alerts.py). Off unless switched on.
+    LEAD_NOTIFY_ENABLED: bool = os.getenv("LEAD_NOTIFY_ENABLED", "false").strip().lower() in ("1", "true", "yes", "on")
+    # Comma-separated recipients of the new-lead email; empty = no email
+    LEAD_NOTIFY_EMAILS: str = os.getenv("LEAD_NOTIFY_EMAILS", "")
+    # In-app + push notification to staff who can see unassigned chats
+    LEAD_NOTIFY_PUSH: bool = os.getenv("LEAD_NOTIFY_PUSH", "true").strip().lower() in ("1", "true", "yes", "on")
+    # Only alert on leads the AI marked qualified
+    LEAD_NOTIFY_QUALIFIED_ONLY: bool = os.getenv("LEAD_NOTIFY_QUALIFIED_ONLY", "false").strip().lower() in ("1", "true", "yes", "on")
     
     FRONTEND_URL: str = os.getenv("FRONTEND_URL", "http://localhost:5173")
     BACKEND_URL: str = os.getenv("BACKEND_URL", "http://localhost:8000")

@@ -189,6 +189,13 @@ def record_lead_capture(
     except Exception as e:
         logger.error(f"CRM sync enqueue failed (lead still recorded): {e}")
 
+    # APCOM: email + push the team (LEAD_NOTIFY_* in .env); background, never raises
+    try:
+        from app.services.lead_alerts import schedule_lead_alert
+        schedule_lead_alert(response)
+    except Exception as e:
+        logger.error(f"Lead alert scheduling failed (lead still recorded): {e}")
+
     return response
 
 
