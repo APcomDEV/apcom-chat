@@ -114,8 +114,9 @@ const { onPointerDown } = useSwipeToClose(swipe)
                 @click="ctrl.requestNewChat"
             >
                 <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M12 4H6a2 2 0 00-2 2v12a2 2 0 002 2h12a2 2 0 002-2v-6"></path>
-                    <path d="M17.5 3.5a2.1 2.1 0 013 3L12 15l-4 1 1-4z"></path>
+                    <!-- APCOM: "End this chat" — a speech bubble with an x (was a compose pencil) -->
+                    <path d="M21 12a8.5 8.5 0 01-12.3 7.6L4 20.5l1-4.4A8.5 8.5 0 1121 12z"></path>
+                    <path d="M10 10l4 4M14 10l-4 4"></path>
                 </svg>
             </button>
             <button

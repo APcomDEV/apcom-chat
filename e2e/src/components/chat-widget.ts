@@ -713,11 +713,11 @@ export class ChatWidget {
     return this.frame.getByRole('region', { name: title })
   }
 
-  /** Start a new chat from the header, confirming that it ends this one. */
+  /** End this chat from the header (APCOM label for the new-chat control); a fresh one opens. */
   async startNewChat(): Promise<void> {
     await step('Customer starts a new chat', async () => {
-      await this.frame.getByRole('button', { name: 'Start a new chat' }).first().click()
-      await this.frame.getByRole('button', { name: 'Start new chat' }).click()
+      await this.frame.getByRole('button', { name: 'End this chat' }).first().click()
+      await this.frame.getByRole('button', { name: 'End chat' }).click()
       // The new conversation is up once the old one's messages are gone
       await expect(this.agentMessages).toHaveCount(0)
     })

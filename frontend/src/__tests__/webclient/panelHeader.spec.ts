@@ -100,10 +100,10 @@ describe('the panel header', () => {
 
     it('offers a new chat only when the agent allows it, and says when it is asking', async () => {
         const { ctrl } = header()
-        expect(wrapper!.find('button[aria-label="Start a new chat"]').exists()).toBe(false)
+        expect(wrapper!.find('button[aria-label="End this chat"]').exists()).toBe(false)
         ctrl.canStartNewChat.value = true
         await wrapper!.vm.$nextTick()
-        const button = wrapper!.get('button[aria-label="Start a new chat"]')
+        const button = wrapper!.get('button[aria-label="End this chat"]')
         expect(button.attributes('aria-expanded')).toBe('false')
         await button.trigger('click')
         expect(ctrl.requestNewChat).toHaveBeenCalledTimes(1)

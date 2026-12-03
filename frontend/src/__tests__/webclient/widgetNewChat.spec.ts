@@ -178,7 +178,7 @@ describe('confirming a new chat', () => {
 
         await newChatButton(wrapper).trigger('click')
         await settle(wrapper)
-        await barButton(wrapper, 'Start new chat').trigger('click')
+        await barButton(wrapper, 'End chat').trigger('click')
         await settle(wrapper, 8)
 
         expect(socketCalls.endChat).toHaveBeenCalledTimes(1)
@@ -197,10 +197,10 @@ describe('confirming a new chat', () => {
 
         await newChatButton(wrapper).trigger('click')
         await settle(wrapper)
-        await barButton(wrapper, 'Start new chat').trigger('click')
+        await barButton(wrapper, 'End chat').trigger('click')
         await settle(wrapper)
 
-        expect(barButton(wrapper, 'Start new chat').attributes('disabled')).toBeDefined()
+        expect(barButton(wrapper, 'End chat').attributes('disabled')).toBeDefined()
         expect(barButton(wrapper, 'Cancel').attributes('disabled')).toBeDefined()
         expect(newChatButton(wrapper).attributes('disabled')).toBeDefined()
 
@@ -216,7 +216,7 @@ describe('confirming a new chat', () => {
         await newChatButton(wrapper).trigger('click')
         await settle(wrapper)
         // Both clicks land in the same tick, before the re-render disables the button.
-        const confirm = barButton(wrapper, 'Start new chat')
+        const confirm = barButton(wrapper, 'End chat')
         confirm.trigger('click')
         confirm.trigger('click')
         await settle(wrapper, 8)
@@ -232,7 +232,7 @@ describe('confirming a new chat', () => {
 
         await newChatButton(wrapper).trigger('click')
         await settle(wrapper)
-        await barButton(wrapper, 'Start new chat').trigger('click')
+        await barButton(wrapper, 'End chat').trigger('click')
         await settle(wrapper, 6)
 
         expect(confirmBar(wrapper).exists()).toBe(true)
@@ -249,7 +249,7 @@ describe('confirming a new chat', () => {
 
         await newChatButton(wrapper).trigger('click')
         await settle(wrapper)
-        await barButton(wrapper, 'Start new chat').trigger('click')
+        await barButton(wrapper, 'End chat').trigger('click')
         await settle(wrapper, 6)
 
         expect(confirmBar(wrapper).text()).toContain(NEW_CHAT_FAILED_TEXT)
@@ -260,7 +260,7 @@ describe('confirming a new chat', () => {
         socketCalls.endChat.mockResolvedValue(false)
         await newChatButton(wrapper).trigger('click')
         await settle(wrapper)
-        await barButton(wrapper, 'Start new chat').trigger('click')
+        await barButton(wrapper, 'End chat').trigger('click')
         await settle(wrapper, 6)
 
         await barButton(wrapper, 'Cancel').trigger('click')
@@ -280,7 +280,7 @@ describe('confirming a new chat', () => {
         vi.useFakeTimers()
         await newChatButton(wrapper).trigger('click')
         await settle(wrapper)
-        await barButton(wrapper, 'Start new chat').trigger('click')
+        await barButton(wrapper, 'End chat').trigger('click')
         await settle(wrapper, 6)
 
         // Pinned current behaviour (odd): confirming clears the auto-withdraw timer and a
@@ -297,12 +297,12 @@ describe('confirming a new chat', () => {
 
         await newChatButton(wrapper).trigger('click')
         await settle(wrapper)
-        await barButton(wrapper, 'Start new chat').trigger('click')
+        await barButton(wrapper, 'End chat').trigger('click')
         await settle(wrapper, 6)
         expect(confirmBar(wrapper).text()).toContain(NEW_CHAT_FAILED_TEXT)
         expect(authorizeCalls(fetchMock).length).toBe(authorizedBefore)
 
-        await barButton(wrapper, 'Start new chat').trigger('click')
+        await barButton(wrapper, 'End chat').trigger('click')
         await settle(wrapper, 8)
 
         expect(socketCalls.endChat).toHaveBeenCalledTimes(2)

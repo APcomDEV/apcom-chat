@@ -19,11 +19,11 @@
  * good, so both surfaces (chat header and the Ask AI bar) ask the same question in
  * the same words, from here.
  */
-export const NEW_CHAT_LABEL = 'Start a new chat'
-export const NEW_CHAT_CONFIRM_QUESTION = 'Start a new chat? This ends the current one.'
-export const NEW_CHAT_CONFIRM_ACTION = 'Start new chat'
+export const NEW_CHAT_LABEL = 'End this chat'
+export const NEW_CHAT_CONFIRM_QUESTION = 'End this chat? This closes the current conversation.'
+export const NEW_CHAT_CONFIRM_ACTION = 'End chat'
 export const NEW_CHAT_CANCEL_ACTION = 'Cancel'
-export const NEW_CHAT_FAILED_TEXT = "Couldn't start a new chat. Please try again."
+export const NEW_CHAT_FAILED_TEXT = "Couldn't end this chat. Please try again."
 
 /** How long the confirmation stays up before it gives up on being answered. */
 export const NEW_CHAT_CONFIRM_TIMEOUT_MS = 15000

@@ -149,9 +149,9 @@ describe('the panel shell', () => {
         expect(wrapper!.get('.cm-footer a').text().replace(/\s+/g, ' ')).toBe('Powered by APCOM')
     })
 
-    it('asks before a new chat ends this one', async () => {
+    it('asks before ending this chat (APCOM: "End chat")', async () => {
         panel({ canStartNewChat: ref(true), newChatArmed: ref(true) })
-        await buttonNamed('Start new chat')!.trigger('click')
+        await buttonNamed('End chat')!.trigger('click')
         expect(ctrl.confirmNewChat).toHaveBeenCalledTimes(1)
         await buttonNamed('Cancel')!.trigger('click')
         expect(ctrl.disarmNewChat).toHaveBeenCalledTimes(1)

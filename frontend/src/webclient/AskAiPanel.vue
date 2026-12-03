@@ -295,8 +295,9 @@ onBeforeUnmount(() => {
             >
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                     stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M12 20h9" />
-                    <path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4 12.5-12.5z" />
+                    <!-- APCOM: "End this chat" — same bubble-with-x as the panel header -->
+                    <path d="M21 12a8.5 8.5 0 01-12.3 7.6L4 20.5l1-4.4A8.5 8.5 0 1121 12z" />
+                    <path d="M10 10l4 4M14 10l-4 4" />
                 </svg>
             </button>
             <button type="button" class="askai__close" aria-label="Close" title="Close (Esc)" @click="emit('close')">
