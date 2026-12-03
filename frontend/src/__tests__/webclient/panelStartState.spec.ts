@@ -48,6 +48,19 @@ const msg = (message_type: string, message: string): WidgetMessage =>
     ({ message_type, message, created_at: '', session_id: '' })
 
 describe('the start state', () => {
+    it('shows no Recent row, even when the visitor has earlier chats (APCOM)', async () => {
+        mountPart(StartState)
+        ctrl.history.value = { ...ctrl.history.value, loaded: true, items: [
+            { id: 'now', title: 'Chat now', last_message: 'Hi', last_from_visitor: true, last_at: '2026-11-11T10:00:00',
+              open: true, current: true, resolved_by: null },
+            { id: 'a', title: 'Chat a', last_message: 'Thanks!', last_from_visitor: false, last_at: '2026-11-10T10:00:00',
+              open: false, current: false, resolved_by: null },
+        ] } as any
+        await nextTick()
+        expect(wrapper!.find('.cm-recent').exists()).toBe(false)
+        expect(ctrl.refreshConversations).not.toHaveBeenCalled()
+    })
+
     it('greets with the welcome title and leads with the welcome subtitle', () => {
         mountPart(StartState, { customization: ref({ welcome_title: 'Good evening', welcome_subtitle: 'How can we help today?' }) })
         expect(wrapper!.get('.cm-start__greeting').text()).toBe('Good evening')

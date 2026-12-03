@@ -171,7 +171,7 @@ export function useConversationHistory(options: {
         if (error?.type === 'conversation_not_found') update({ viewingLoading: false, continuing: false, viewing: null })
     })
 
-    /** Read the first page (the screen, or the start state's Recent row). */
+    /** Read the first page (the history screen; APCOM shows no Recent row on the start state). */
     const refreshConversations = () => {
         update({ loading: true, nextCursor: null })
         options.emit('list_conversations', {})
