@@ -131,7 +131,7 @@ function submitReject(reason: string) {
           <div class="banner-sub">
             <template v-if="proposal.decided_by_name">By {{ proposal.decided_by_name }} — </template>
             the ticket was resolved and the customer notified. Any infrastructure change is
-            performed by your team, not ChatterMate.
+            performed by your team, not APCOM Chat.
           </div>
         </div>
       </div>

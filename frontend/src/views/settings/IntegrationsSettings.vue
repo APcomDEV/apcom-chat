@@ -458,7 +458,7 @@ const availableIntegrations = computed<IntegrationCard[]>(() => [
   {
     id: 'jira',
     name: 'Jira',
-    description: 'Connect to Jira to create issues directly from ChatterMate.',
+    description: 'Connect to Jira to create issues directly from APCOM Chat.',
     logo: jiraLogo,
     category: 'PROJECT MANAGEMENT',
     color: 'purple',

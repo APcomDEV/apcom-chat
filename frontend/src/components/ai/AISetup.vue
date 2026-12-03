@@ -648,7 +648,7 @@ const subtitle = computed(() =>
                     Enter any model ID your provider supports — we'll validate it with your API key.
                   </p>
                   <p v-if="useCustomModel" class="model-warning">
-                    ⚠️ Custom models aren't verified by ChatterMate. Smaller or older models may not reliably support tool calling and structured output, which can affect knowledge search, lead capture, and ending chats. Prefer a larger, tool-calling-capable model.
+                    ⚠️ Custom models aren't verified by APCOM. Smaller or older models may not reliably support tool calling and structured output, which can affect knowledge search, lead capture, and ending chats. Prefer a larger, tool-calling-capable model.
                   </p>
                 </div>
 

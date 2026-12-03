@@ -51,7 +51,7 @@ WELCOME_WITH_AGENT = (
     "knowledge and can bring in a human when you need one."
 )
 WELCOME_NO_AGENT = (
-    "Hi! I'm ChatterMate. 👋\n\n"
+    "Hi! I'm APCOM Chat. 👋\n\n"
     "No agent is connected to this workspace yet. Set one up in APCOM Chat and "
     "I'll start answering here."
 )

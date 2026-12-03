@@ -2180,7 +2180,7 @@ import {
           }
         })
         .catch((error) => {
-          console.error('ChatterMate: tokenProvider failed', error)
+          console.error('APCOM Chat: tokenProvider failed', error)
           if (stale()) return
           removeToken()
           window.chattermateToken = null
@@ -2224,7 +2224,7 @@ import {
           postToFrame({ type: 'TOKEN_REFRESH', token: next })
         })
         .catch((error) => {
-          console.error('ChatterMate: tokenProvider failed', error)
+          console.error('APCOM Chat: tokenProvider failed', error)
           postToFrame({ type: 'IDENTITY_UNAVAILABLE' })
         })
         .finally(() => {

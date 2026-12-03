@@ -447,7 +447,7 @@ async def _own_app(access_token: str, secret: str | None) -> OwnApp | None:
     except AppSecretRequired:
         raise HTTPException(status_code=400, detail=(
             "Enter your Meta app's secret, from App settings → Basic. Meta signs incoming "
-            "messages with it, so without it they can't reach ChatterMate.")) from None
+            "messages with it, so without it they can't reach APCOM Chat.")) from None
     except AppSecretMismatch:
         raise HTTPException(status_code=400, detail=(
             "That app secret is not the one for the Meta app this token comes from. "
@@ -681,7 +681,7 @@ async def list_messenger_signup_pages(
     # business-portfolio login can show instead of a dead end
     if not pages and not unavailable:
         raise HTTPException(status_code=400, detail=(
-            "No Facebook Pages were shared with ChatterMate. Run the connect "
+            "No Facebook Pages were shared with APCOM Chat. Run the connect "
             "again and tick the Page you want to use."))
 
     return MessengerSignupPagesOut(

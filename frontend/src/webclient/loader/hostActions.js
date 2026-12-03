@@ -144,7 +144,7 @@ export function createHostActions(postToFrame, storage) {
     Object.keys(map).forEach(function (name) {
       const handler = toHandler(map[name])
       if (NAME_PATTERN.test(name) && handler) handlers[name] = handler
-      else console.warn('ChatterMate: ignored action "' + name + '" (needs a lowercase name and a function)')
+      else console.warn('APCOM Chat: ignored action "' + name + '" (needs a lowercase name and a function)')
     })
     announce()
   }

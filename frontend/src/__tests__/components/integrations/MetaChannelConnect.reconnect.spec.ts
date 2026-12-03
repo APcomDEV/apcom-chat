@@ -143,7 +143,7 @@ describe('MetaChannelConnect one-click reconnect', () => {
   })
 
   it('Messenger: "no Pages shared" stays on screen and clears on the next try', async () => {
-    const noPages = 'No Facebook Pages were shared with ChatterMate. Run the connect again and tick the Page you want to use.'
+    const noPages = 'No Facebook Pages were shared with APCOM Chat. Run the connect again and tick the Page you want to use.'
     vi.mocked(channelsService.listMessengerSignupPages).mockRejectedValueOnce(
       { response: { status: 400, data: { detail: noPages } } })
     const wrapper = await reconnectWithOneClick(broken('messenger', 'PAGE1'))

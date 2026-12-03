@@ -92,9 +92,9 @@ export const UNBLOCK_GUIDES: Record<BrowserKind, UnblockGuide> = {
   },
   'ios-app': {
     browser: 'the iPhone app',
-    summary: 'Turn them on in iPhone Settings → Apps → ChatterMate.',
+    summary: 'Turn them on in iPhone Settings → Apps → APCOM Chat.',
     steps: [
-      { text: 'Open Settings, tap Apps, then ChatterMate.', picture: { kind: 'ios-settings', screen: 'apps' } },
+      { text: 'Open Settings, tap Apps, then APCOM Chat.', picture: { kind: 'ios-settings', screen: 'apps' } },
       { text: 'Tap Notifications, turn on Allow Notifications, then come back.', picture: { kind: 'ios-settings', screen: 'toggle' } },
     ],
   },
