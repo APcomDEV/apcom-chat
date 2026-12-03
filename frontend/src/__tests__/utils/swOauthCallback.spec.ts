@@ -65,6 +65,22 @@ describe('service worker navigation denylist', () => {
     )
   })
 
+  describe('the public help center is served by the backend, not the SPA', () => {
+    it.each([
+      '/help/apcom-technology-solutions',
+      '/help/apcom-technology-solutions/',
+      '/help/apcom-technology-solutions/articles/some-faq',
+      '/help/apcom-technology-solutions/search?q=pricing',
+    ])('denies %s', (path) => {
+      expect(isDeniedNavigation(path)).toBe(true)
+    })
+
+    it('does not catch dashboard routes that merely start with "help"', () => {
+      expect(isDeniedNavigation('/help-center')).toBe(false)
+      expect(isDeniedNavigation('/helpdesk')).toBe(false)
+    })
+  })
+
   it('covers any other standalone file in public/, not just the ones we listed', () => {
     // The point of the extension rule: nothing new has to be enumerated.
     expect(isDeniedNavigation('/robots.txt')).toBe(true)

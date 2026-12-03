@@ -30,6 +30,10 @@ export const NAVIGATION_DENYLIST: RegExp[] = [
   /^\/widget/,
   /^\/webclient/,
   /^\/shopify/,
+  // The public help center in path mode (/help/{slug}/...) is server-rendered by
+  // the backend. Answer it with index.html and a browser that has the dashboard
+  // installed shows the dashboard's login instead of the help center.
+  /^\/help\//,
   // Anything carrying a file extension is a real file served from public/,
   // never an SPA route — no route in the router has one.
   //
